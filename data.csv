@@ -1,4 +1,4 @@
-subject,team,position,contract_type,height,age,points_per_game,years_experience,conference,draft_round,rpg,mpg,weight,nba_seasons,all_nba,college,games_played,fg_percentage,three_pt_percentage,turnovers_per_game,fouls_per_game,steal_rank,apg,defensive_role,ft_percentage,three_pm,fga,blocks_per_game,offensive_rebounds,defensive_rebounds,playoff-appearences,jersey_number,olympics,Column 34
+ subject,team,position,contract_type,height,age,points_per_game,years_experience,conference,draft_round,rpg,mpg,weight,nba_seasons,all_nba,college,games_played,fg_percentage,three_pt_percentage,turnovers_per_game,fouls_per_game,steal_rank,apg,defensive_role,ft_percentage,three_pm,fga,blocks_per_game,offensive_rebounds,defensive_rebounds,playoff-appearences,jersey_number,olympics,Column 34
 C.J. McCollum,11,sg,1,75,35,18.7,13,east,1,3.3,31.8,190,13,0,Lehigh,76,45.5%,37.5%,2.1,2.4,1,3.9,1,82.1%,2.7,15.1,0.4,0.6,2.7,9,3,0,
 Nickeil Alexander-Walker,11,sg,2,77.1,28,20.8,7,east,1,3.4,33.9,205,7,0,Virginia Tech,78,45.9%,39.9%,2,2.4,1.3,3.8,1,80.5%,2.9,15.8,0.5,0.7,2.7,5,9,0,
 Dyson Daniels,1,sf,1,79.9,23,17.3,4,east,1,5.3,29.6,199,4,0,Fresno State,37,43.9%,39.2%,2.3,2.1,1,3.5,1,75.4%,1.8,14.1,0.6,1.1,4.2,2,11,1,
@@ -63,13 +63,13 @@ Desmond Bane,14,sg,2,77.3,28,20,6,east,1,4.5,32,215,6,0,TCU,65,61%,39%,2,2,1,4.5
 Franz Wagner,14,sf,1,81.2,25,22,5,east,1,5.5,33,220,5,1,Michigan,65,50%,35%,2.5,2.5,1,4.5,5,0%,1.8,0,0.3,1,6,3,22,0,
 Paolo Banchero,14,pf,1,82.4,23,25,4,east,1,8,35,250,4,1,Duke,60,42%,33%,3.5,2.5,0.8,5,3,75%,1.8,14,0.7,2,6,4,5,0,
 Wendell Carter Jr.,14,c,2,82.7,27,11,8,east,1,8,28,270,8,0,Duke,0,47%,35%,1.5,2.5,0.6,2,7,55%,1,7,0.8,2,0,3,34,0,
-Caleb Wilson,12,pf,1,81.2,19,0,1,east,1,0,0,215,1,0,North Carolina,60,48%,0%,0,0,0,0,1,75%,0,10,0,0,6.5,3,0,0,
+Caleb Wilson,12,pf,1,81.2,19,18,1,east,1,0,30,215,1,0,North Carolina,60,48%,0%,0,0,0,0,1,75%,0,10,0,0,6.5,3,0,0,
 Josh Giddey,6,pg,2,80.9,23,18,5,east,1,8,32,214,5,0,Oklahoma State,60,46%,36%,1.5,2,1,8,2,85%,1.5,15,0.5,1.5,6,4,3,0,
 Nic Claxton,2,c,2,83.4,27,11,7,east,2,8.5,28,215,7,0,Georgia,65,52%,0%,1.5,3,0.7,2,5,88%,0,18,2,2.5,4,0,33,0,
 Matas Buzelis,6,pf,1,81.4,22,14,2,east,1,5,31,196,2,0,G League Ignite,60,0%,35%,1.5,2.5,1,2,3,80%,1.5,11,1.5,1,2.5,2,14,0,
 Normann Powell,13,sg,2,75.5,33,22,11,east,2,3,34,215,11,0,UCLA,50,47%,40%,2,2,1,2.5,7,0%,3,0,0.3,0.5,2.6,3,24,0,
 Trae Young,15,pg,2,73.2,27,25,8,east,1,3,30,164,8,1,Oklahoma State,65,57%,35%,3,1.5,1,10,1,80%,3,16,0.2,0.4,4,1,3,0,
-Kyshawn George,15,sf,1,80.6,22,14,2,east,1,5,0,200,2,0,Miami,0,45%,36%,2,2.5,1,4,2,70%,2,11,0.5,1,0,6,18,0,
+Kyshawn George,15,sf,1,80.6,22,14,2,east,1,5,29,200,2,0,Miami,0,45%,36%,2,2.5,1,4,2,70%,2,11,0.5,1,0,6,18,0,
 AJ Dybantsa,12,sf,1,80.9,19,0,1,east,1,0,32,210,1,0,BYU,55,48%,0%,0,0,0,0,5,75%,0,10,0,0,8,5,0,0,
 Anthony Davis,15,pf,2,82.5,22,22,14,east,1,11,28,253,14,1,Kentucky,65,43%,27%,2,2.5,1.2,3.5,3,78%,0.5,11,2,3,5,8,3,1,
 Alex Sarr,15,c,1,84,21,15,2,east,1,7,37,205,2,0,International,65,44%,30%,2,2.5,2,2,7,85%,1,12,2,2,5,1,20,0,
